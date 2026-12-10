@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=5">
 
 <script type="application/ld+json">
 {
@@ -73,8 +73,20 @@
 }
 </script>
 </head>
-<body>
+<body class="is-loading">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Abertura: o nó se desenha e a cortina sobe -->
+  <div class="intro" aria-hidden="true">
+    <div class="intro-inner">
+      <svg class="intro-knot" viewBox="0 0 120 120">
+        <circle cx="60" cy="45" r="28"/><circle cx="46" cy="69" r="28"/><circle cx="74" cy="69" r="28"/>
+      </svg>
+      <p class="intro-name">Lívia Pagliaro</p>
+    </div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span></span></div>
 
   <header class="top">
     <a class="brand" href="#inicio" aria-label="Lívia Pagliaro, início">
@@ -92,167 +104,230 @@
   </header>
 
   <main id="conteudo">
-    <!-- Abertura -->
+    <!-- ============ Abertura ============ -->
     <section class="hero" id="inicio">
-      <div class="hero-text">
-        <p class="kicker" data-rise>Psicanálise · Psicoterapia</p>
+      <div class="hero-copy">
+        <p class="kicker hero-in">Psicóloga · Psicanalista</p>
         <h1 class="display" aria-label="Lívia Pagliaro">
-          <span class="line"><span data-line>Lívia</span></span>
-          <span class="line"><span data-line class="indent">Pagliaro</span></span>
+          <span class="row" data-split>Lívia</span>
+          <span class="row italic" data-split>Pagliaro</span>
         </h1>
-        <p class="hero-lead" data-rise>Psicóloga e psicanalista. Atendimento a adultos no Fundinho, em Uberlândia, e online.</p>
-        <div class="hero-actions" data-rise>
-          <a class="link-arrow" href="#contato">
-            <span>Agendar uma primeira conversa</span>
+        <p class="hero-lead hero-in">Análise e psicoterapia para adultos, no Fundinho, em Uberlândia, e online para todo o Brasil.</p>
+
+        <div class="hero-actions hero-in">
+          <a class="btn-ink" href="#contato" data-magnetic>
+            <span class="btn-ink-fill" aria-hidden="true"></span>
+            <span class="btn-ink-text">Agendar uma conversa</span>
             <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5"/></svg>
           </a>
-          <span class="crp">CRP 04/54.271</span>
+          <a class="google-pill" href="https://share.google/Htaxkq9tp87g2vseH" target="_blank" rel="noopener">
+            <svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z"/></svg>
+            <span><strong>Perfil no Google</strong><em>Avaliações, endereço e como chegar</em></span>
+          </a>
         </div>
       </div>
 
-      <figure class="portrait">
-        <div class="portrait-frame">
+      <figure class="hero-portrait">
+        <svg class="orbit" viewBox="0 0 400 400" aria-hidden="true">
+          <circle cx="200" cy="160" r="118"/><circle cx="148" cy="250" r="118"/><circle cx="252" cy="250" r="118"/>
+        </svg>
+        <div class="arch">
           <img src="avatar.jpg" alt="Retrato de Lívia Pagliaro" width="400" height="400">
         </div>
-        <figcaption>Uberlândia · Online</figcaption>
+        <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circ" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+          <circle cx="100" cy="100" r="96"/>
+          <text><textPath href="#circ" textLength="462" lengthAdjust="spacing">palavra · escuta · desejo · sonho ·</textPath></text>
+          <g class="badge-knot"><circle cx="100" cy="90" r="16"/><circle cx="92" cy="104" r="16"/><circle cx="108" cy="104" r="16"/></g>
+        </svg>
+        <figcaption class="crp">CRP 04/54.271</figcaption>
       </figure>
     </section>
 
-    <!-- Epígrafe -->
-    <section class="epigraph" aria-label="Epígrafe">
-      <div class="rule" data-rule></div>
-      <blockquote data-rise>
-        <p lang="de">Wo Es war, soll Ich werden.</p>
-        <p class="translation">Onde era o Isso, ali o Eu deve advir.</p>
-      </blockquote>
-      <p class="attrib" data-rise>Sigmund Freud, 1933</p>
-      <div class="rule" data-rule></div>
+    <!-- ============ Faixa de palavras ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>sonho</span><i></i><span>desejo</span><i></i><span>lapso</span><i></i><span>palavra</span><i></i><span>silêncio</span><i></i><span>memória</span><i></i><span>escuta</span><i></i><span>repetição</span><i></i>
+        <span>sonho</span><i></i><span>desejo</span><i></i><span>lapso</span><i></i><span>palavra</span><i></i><span>silêncio</span><i></i><span>memória</span><i></i><span>escuta</span><i></i><span>repetição</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ A análise ============ -->
+    <section class="statement" id="analise" aria-labelledby="t-analise">
+      <p class="label reveal" id="t-analise"><span class="num">I.</span> A análise</p>
+      <p class="statement-text" data-scrub>Na análise, fala-se livremente, sem roteiro, sem pressa e sem julgamento. No que se diz, e também no que escapa, aparecem aquilo que se <em>repete</em>, o que faz <em>sofrer</em> e o que se <em>deseja</em>.</p>
+      <p class="statement-foot reveal">O sigilo é absoluto. O ritmo e a frequência das sessões são combinados entre analista e paciente.</p>
     </section>
 
-    <!-- I. A análise -->
-    <section class="chapter" id="analise" aria-labelledby="t-analise">
-      <div class="chapter-head">
-        <span class="numeral" data-rise>I.</span>
-        <h2 id="t-analise" class="chapter-title"><span class="line"><span data-line>A análise</span></span></h2>
+    <!-- ============ Formações do inconsciente ============ -->
+    <section class="formations" aria-labelledby="t-form-inc">
+      <div class="formations-head">
+        <p class="label reveal">O que se escuta</p>
+        <h2 class="h2 reveal" id="t-form-inc">As formações<br><em>do inconsciente</em></h2>
       </div>
-      <div class="chapter-body">
-        <p class="lead" data-rise>Um trabalho feito pela fala, no tempo de cada um.</p>
-        <p data-rise>Na análise, fala-se livremente, sem roteiro e sem julgamento. Ao longo das sessões, o que se diz vai mostrando aquilo que se repete, o que faz sofrer e o que se deseja, muitas vezes de um modo que a própria pessoa ainda não conhecia.</p>
-        <p data-rise>O sigilo é absoluto. O ritmo e a frequência das sessões são combinados entre analista e paciente.</p>
-      </div>
+      <ol class="cards">
+        <li class="card reveal">
+          <span class="card-n">01</span>
+          <h3>Sonhos</h3>
+          <p>Para Freud, a via régia para o conhecimento do inconsciente.</p>
+          <span class="card-line" aria-hidden="true"></span>
+        </li>
+        <li class="card reveal">
+          <span class="card-n">02</span>
+          <h3>Atos falhos</h3>
+          <p>O esquecimento, o tropeço na fala, a palavra que sai trocada.</p>
+          <span class="card-line" aria-hidden="true"></span>
+        </li>
+        <li class="card reveal">
+          <span class="card-n">03</span>
+          <h3>Repetição</h3>
+          <p>Aquilo que retorna, de novo e de novo, apesar de nós.</p>
+          <span class="card-line" aria-hidden="true"></span>
+        </li>
+        <li class="card reveal">
+          <span class="card-n">04</span>
+          <h3>Sintoma</h3>
+          <p>Uma mensagem cifrada, que pede para ser escutada.</p>
+          <span class="card-line" aria-hidden="true"></span>
+        </li>
+      </ol>
     </section>
 
-    <!-- II. Atendimento -->
-    <section class="chapter" id="atendimento" aria-labelledby="t-atend">
-      <div class="chapter-head">
-        <span class="numeral" data-rise>II.</span>
-        <h2 id="t-atend" class="chapter-title"><span class="line"><span data-line>O atendimento</span></span></h2>
+    <!-- ============ Atendimento ============ -->
+    <section class="care-modes" id="atendimento" aria-labelledby="t-atend">
+      <div class="section-head">
+        <p class="label reveal"><span class="num">II.</span> O atendimento</p>
+        <h2 class="h2 reveal" id="t-atend">Presencial ou <em>online</em></h2>
+        <p class="section-sub reveal">Análise e psicoterapia individual para adultos. Valores e horários são tratados diretamente, em particular.</p>
       </div>
-      <div class="chapter-body">
-        <p class="lead" data-rise>Análise e psicoterapia individual para adultos.</p>
-        <div class="pair">
-          <div class="pair-item" data-rise>
-            <h3>Presencial</h3>
-            <p>Consultório no Fundinho, em Uberlândia.<br>Rua Mercedes Brasileiro, 122.</p>
+
+      <div class="modes">
+        <article class="mode reveal">
+          <div class="map">
+            <iframe title="Mapa do consultório no Fundinho, Uberlândia" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Rua%20Mercedes%20Brasileiro%2C%20122%2C%20Fundinho%2C%20Uberl%C3%A2ndia%20-%20MG&z=16&output=embed"></iframe>
           </div>
-          <div class="pair-item" data-rise>
+          <div class="mode-body">
+            <h3>Presencial</h3>
+            <p>Rua Mercedes Brasileiro, 122<br>Fundinho · Uberlândia/MG</p>
+            <a class="google-row" href="https://share.google/Htaxkq9tp87g2vseH" target="_blank" rel="noopener">
+              <svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z"/></svg>
+              <span><strong>Perfil no Google</strong><em>Avaliações, endereço e como chegar</em></span>
+              <svg class="arr" viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="mode mode-online reveal">
+          <div class="wave" aria-hidden="true">
+            <svg viewBox="0 0 600 200" preserveAspectRatio="none">
+              <path class="w1" d=""/><path class="w2" d=""/><path class="w3" d=""/>
+            </svg>
+          </div>
+          <div class="mode-body">
             <h3>Online</h3>
             <p>Por áudio ou vídeo, para todo o Brasil, com o mesmo enquadre e sigilo do presencial.</p>
           </div>
-        </div>
-        <p class="aside" data-rise>Valores e horários são tratados diretamente, em particular.</p>
+        </article>
       </div>
     </section>
 
-    <!-- III. Formação -->
-    <section class="chapter" id="formacao" aria-labelledby="t-form">
-      <div class="chapter-head">
-        <span class="numeral" data-rise>III.</span>
-        <h2 id="t-form" class="chapter-title"><span class="line"><span data-line>Formação</span></span></h2>
+    <!-- ============ Formação ============ -->
+    <section class="cv-section" id="formacao" aria-labelledby="t-cv">
+      <div class="section-head">
+        <p class="label reveal"><span class="num">III.</span> Formação</p>
+        <h2 class="h2 reveal" id="t-cv">Percurso</h2>
       </div>
-      <div class="chapter-body">
-        <dl class="cv">
-          <div data-rise><dt>Mestrado</dt><dd>Mestre em Psicologia pela Universidade Federal de Uberlândia.</dd></div>
-          <div data-rise><dt>Internacional</dt><dd>Formação pela Université Paris Descartes, França.</dd></div>
-          <div data-rise><dt>Clínica</dt><dd>Dedicação exclusiva à clínica psicanalítica desde 2018.</dd></div>
-          <div data-rise><dt>Registro</dt><dd>CRP 04/54.271.</dd></div>
-        </dl>
-      </div>
+      <ol class="timeline">
+        <li class="tl reveal">
+          <span class="tl-k">Brasil</span>
+          <span class="tl-v">Mestre em Psicologia pela Universidade Federal de Uberlândia.</span>
+        </li>
+        <li class="tl reveal">
+          <span class="tl-k">França</span>
+          <span class="tl-v">Formação internacional pela Université Paris Descartes.</span>
+        </li>
+        <li class="tl reveal">
+          <span class="tl-k">Desde 2018</span>
+          <span class="tl-v">Dedicação exclusiva à clínica, como psicóloga e psicanalista.</span>
+        </li>
+      </ol>
     </section>
 
-    <!-- Citações -->
+    <!-- ============ Citações ============ -->
     <section class="voices" aria-label="Citações da psicanálise">
+      <p class="voices-de reveal" lang="de">Wo Es war, soll Ich werden.</p>
       <div class="voices-stage" aria-live="polite">
         <figure class="voice is-on">
-          <blockquote>O Eu não é senhor em sua própria casa.</blockquote>
+          <blockquote data-words>O Eu não é senhor em sua própria casa.</blockquote>
           <figcaption>Sigmund Freud</figcaption>
         </figure>
         <figure class="voice">
-          <blockquote>A interpretação dos sonhos é a via régia para o conhecimento do inconsciente.</blockquote>
+          <blockquote data-words>Onde era o Isso, ali o Eu deve advir.</blockquote>
           <figcaption>Sigmund Freud</figcaption>
         </figure>
         <figure class="voice">
-          <blockquote>O inconsciente é estruturado como uma linguagem.</blockquote>
+          <blockquote data-words>O inconsciente é estruturado como uma linguagem.</blockquote>
           <figcaption>Jacques Lacan</figcaption>
         </figure>
         <figure class="voice">
-          <blockquote>É no brincar, e talvez apenas no brincar, que a criança ou o adulto fruem sua liberdade de criação.</blockquote>
+          <blockquote data-words>É no brincar, e talvez apenas no brincar, que a criança ou o adulto fruem sua liberdade de criação.</blockquote>
           <figcaption>D. W. Winnicott</figcaption>
         </figure>
       </div>
-      <div class="voices-index" aria-hidden="true"><span class="cur">01</span> / <span>04</span></div>
+      <div class="voices-bar" aria-hidden="true"><span></span></div>
     </section>
 
-    <!-- IV. Contato -->
-    <section class="chapter contact" id="contato" aria-labelledby="t-contato">
-      <div class="chapter-head">
-        <span class="numeral" data-rise>IV.</span>
-        <h2 id="t-contato" class="chapter-title"><span class="line"><span data-line>Contato</span></span></h2>
-      </div>
-      <div class="chapter-body">
-        <a class="primary" data-rise href="https://wa.me/5521964750686?text=Ol%C3%A1%2C%20L%C3%ADvia.%20Gostaria%20de%20agendar%20uma%20primeira%20conversa." target="_blank" rel="noopener">
-          <span class="primary-label">Agendar pelo WhatsApp</span>
-          <span class="primary-meta">(21) 96475-0686</span>
-          <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5"/></svg>
-        </a>
-        <a class="secondary" data-rise href="https://docs.google.com/forms/d/e/1FAIpQLSfzFC0seP21qFrtCmvSIaYG7X9u4TnW01CpuRgLVEiVfEwsOQ/viewform" target="_blank" rel="noopener">
-          <span>Sem horário disponível? Entre na lista de espera</span>
+    <!-- ============ Contato ============ -->
+    <section class="contact" id="contato" aria-labelledby="t-contato">
+      <p class="label reveal"><span class="num">IV.</span> Contato</p>
+      <h2 class="contact-title" id="t-contato">
+        <span class="row" data-split-scroll>Vamos</span>
+        <span class="row italic" data-split-scroll>conversar?</span>
+      </h2>
+
+      <div class="contact-grid">
+        <a class="cta-big reveal" href="https://wa.me/5521964750686?text=Ol%C3%A1%2C%20L%C3%ADvia.%20Gostaria%20de%20agendar%20uma%20primeira%20conversa." target="_blank" rel="noopener" data-magnetic>
+          <span class="cta-fill" aria-hidden="true"></span>
+          <span class="cta-k">WhatsApp</span>
+          <span class="cta-t">Agendar uma primeira conversa</span>
+          <span class="cta-m">(21) 96475-0686</span>
           <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5"/></svg>
         </a>
 
-        <div class="details">
-          <div data-rise>
-            <h3>Consultório</h3>
-            <p>Rua Mercedes Brasileiro, 122<br>Fundinho · Uberlândia/MG</p>
-            <a class="u" href="https://share.google/Htaxkq9tp87g2vseH" target="_blank" rel="noopener">Ver no Google</a>
-          </div>
-          <div data-rise>
-            <h3>Instagram</h3>
-            <p><a class="u" href="https://www.instagram.com/liviapagliaropsicologa" target="_blank" rel="noopener">@liviapagliaropsicologa</a></p>
-          </div>
-          <div data-rise>
-            <h3>Em breve</h3>
-            <p>Cartas mensais no Substack, vídeos no YouTube e textos sobre psicanálise.</p>
-          </div>
+        <div class="contact-side">
+          <a class="row-link reveal" href="https://docs.google.com/forms/d/e/1FAIpQLSfzFC0seP21qFrtCmvSIaYG7X9u4TnW01CpuRgLVEiVfEwsOQ/viewform" target="_blank" rel="noopener">
+            <span><em>Agenda cheia?</em> Entre na lista de espera</span>
+            <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5"/></svg>
+          </a>
+          <a class="row-link reveal" href="https://share.google/Htaxkq9tp87g2vseH" target="_blank" rel="noopener">
+            <span><em>Google</em> Avaliações, endereço e como chegar</span>
+            <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5"/></svg>
+          </a>
+          <a class="row-link reveal" href="https://www.instagram.com/liviapagliaropsicologa" target="_blank" rel="noopener">
+            <span><em>Instagram</em> @liviapagliaropsicologa</span>
+            <svg viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5"/></svg>
+          </a>
+          <p class="soon reveal"><span>Em breve</span> Cartas mensais no Substack, vídeos no YouTube e textos sobre psicanálise.</p>
         </div>
       </div>
     </section>
 
-    <aside class="care" data-rise>
-      <p><span class="care-k">Em caso de crise</span> Se você está em sofrimento intenso, ligue <a href="tel:188">188</a> (CVV), gratuito, sigiloso e disponível 24 horas. Este site não substitui atendimento de urgência.</p>
+    <aside class="crisis reveal">
+      <p><span class="crisis-k">Em caso de crise</span> Se você está em sofrimento intenso, ligue <a href="tel:188">188</a> (CVV), gratuito, sigiloso e disponível 24 horas. Este site não substitui atendimento de urgência.</p>
     </aside>
   </main>
 
   <footer class="foot">
-    <svg class="knot" viewBox="0 0 48 48" aria-hidden="true">
-      <circle cx="24" cy="18" r="11"/><circle cx="18.5" cy="27.5" r="11"/><circle cx="29.5" cy="27.5" r="11"/>
-    </svg>
-    <p>Lívia Pagliaro · Psicóloga e Psicanalista · CRP 04/54.271</p>
-    <p class="fine">O conteúdo deste site é informativo e não substitui avaliação psicológica individual.</p>
+    <p class="foot-name" aria-hidden="true">Lívia <em>Pagliaro</em></p>
+    <div class="foot-row">
+      <p>Psicóloga e Psicanalista · CRP 04/54.271</p>
+      <p>O conteúdo deste site é informativo e não substitui avaliação psicológica individual.</p>
+    </div>
   </footer>
 
-  <a class="dock" href="#contato" aria-hidden="true" tabindex="-1">Agendar uma conversa</a>
+  <a class="dock" href="#contato" tabindex="-1" aria-hidden="true">Agendar uma conversa</a>
 
-  <script src="script.js?v=2" defer></script>
+  <script src="script.js?v=5" defer></script>
 </body>
 </html>
